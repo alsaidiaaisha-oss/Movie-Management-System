@@ -1,0 +1,15 @@
+C:\Users\alsai\Downloads\BackEnd\BackEnd\MovieManagementSystem\MovieManagementSystem\bin\Debug\net8.0\MovieManagementSystem.exe
+C:\Users\alsai\Downloads\BackEnd\BackEnd\MovieManagementSystem\MovieManagementSystem\bin\Debug\net8.0\MovieManagementSystem.deps.json
+C:\Users\alsai\Downloads\BackEnd\BackEnd\MovieManagementSystem\MovieManagementSystem\bin\Debug\net8.0\MovieManagementSystem.runtimeconfig.json
+C:\Users\alsai\Downloads\BackEnd\BackEnd\MovieManagementSystem\MovieManagementSystem\bin\Debug\net8.0\MovieManagementSystem.dll
+C:\Users\alsai\Downloads\BackEnd\BackEnd\MovieManagementSystem\MovieManagementSystem\bin\Debug\net8.0\MovieManagementSystem.pdb
+C:\Users\alsai\Downloads\BackEnd\BackEnd\MovieManagementSystem\MovieManagementSystem\obj\Debug\net8.0\MovieManagementSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\alsai\Downloads\BackEnd\BackEnd\MovieManagementSystem\MovieManagementSystem\obj\Debug\net8.0\MovieManagementSystem.AssemblyInfoInputs.cache
+C:\Users\alsai\Downloads\BackEnd\BackEnd\MovieManagementSystem\MovieManagementSystem\obj\Debug\net8.0\MovieManagementSystem.AssemblyInfo.cs
+C:\Users\alsai\Downloads\BackEnd\BackEnd\MovieManagementSystem\MovieManagementSystem\obj\Debug\net8.0\MovieManagementSystem.csproj.CoreCompileInputs.cache
+C:\Users\alsai\Downloads\BackEnd\BackEnd\MovieManagementSystem\MovieManagementSystem\obj\Debug\net8.0\MovieManagementSystem.sourcelink.json
+C:\Users\alsai\Downloads\BackEnd\BackEnd\MovieManagementSystem\MovieManagementSystem\obj\Debug\net8.0\MovieManagementSystem.dll
+C:\Users\alsai\Downloads\BackEnd\BackEnd\MovieManagementSystem\MovieManagementSystem\obj\Debug\net8.0\refint\MovieManagementSystem.dll
+C:\Users\alsai\Downloads\BackEnd\BackEnd\MovieManagementSystem\MovieManagementSystem\obj\Debug\net8.0\MovieManagementSystem.pdb
+C:\Users\alsai\Downloads\BackEnd\BackEnd\MovieManagementSystem\MovieManagementSystem\obj\Debug\net8.0\MovieManagementSystem.genruntimeconfig.cache
+C:\Users\alsai\Downloads\BackEnd\BackEnd\MovieManagementSystem\MovieManagementSystem\obj\Debug\net8.0\ref\MovieManagementSystem.dll
